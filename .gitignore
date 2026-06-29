@@ -1,0 +1,26 @@
+logs/
+*.pyc
+*.egg-info
+.vscode/
+
+# Python 缓存与虚拟环境
+__pycache__/
+*$py.class
+venv/
+env/
+.env
+
+# 强化学习产生的巨型权重模型
+runs/
+*.pt
+*.pth
+*.onnx
+*.log
+
+# ROS 2 编译产物 (绝对不能传)
+build/
+install/
+log/
+
+# 系统隐藏文件
+.DS_Store
